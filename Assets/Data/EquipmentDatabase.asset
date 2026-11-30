@@ -1,0 +1,163 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 934ff2a0c5519cf409d46315ccf9813c, type: 3}
+  m_Name: EquipmentDatabase
+  m_EditorClassIdentifier: 
+  Equipments:
+  - Id: Mage_Head
+    Name: "\u6CD5\u5E08\u5934\u9970"
+    Suit: 0
+    Type: 0
+    Icon: {fileID: 21300000, guid: 6de9af4f3cc3215439650d8869c40772, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 3789588f089d2b947ba7d5078e175cdf, type: 3}
+  - Id: Mage_Inner
+    Name: "\u6CD5\u5E08\u5185\u886C"
+    Suit: 0
+    Type: 1
+    Icon: {fileID: 21300000, guid: f82d251184fc6c745b4cd0d9a5c15e3f, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 6689c32ec2fcd594c855b8dcbe5ec8bb, type: 3}
+  - Id: Mage_Coat
+    Name: "\u6CD5\u5E08\u5916\u5957"
+    Suit: 0
+    Type: 2
+    Icon: {fileID: 21300000, guid: c3c617ec1551b144fad1996337b30b55, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 2e5e638f59906f64b955876f4e9d2ab3, type: 3}
+    - {fileID: 21300000, guid: b05c03b7ab617f24589b653317ef0b2d, type: 3}
+  - Id: Mage_Shoes
+    Name: "\u6CD5\u5E08\u978B\u5B50"
+    Suit: 0
+    Type: 4
+    Icon: {fileID: 21300000, guid: e89d54a4b9c641246a40cb6db8382cac, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 563f018da6b121941bb3fe5450aa7a00, type: 3}
+    - {fileID: 21300000, guid: 2bd6395d1d25d754da59bdf4f33f364c, type: 3}
+  - Id: Mage_Pants
+    Name: "\u6CD5\u5E08\u4E0B\u88C5"
+    Suit: 0
+    Type: 3
+    Icon: {fileID: 21300000, guid: a70f8780536d16c4b915b973b1d07b62, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: a0159f1322bace44e89e90a512c54b22, type: 3}
+  - Id: Pirate_Head
+    Name: "\u6D77\u76D7\u5934\u9970"
+    Suit: 1
+    Type: 0
+    Icon: {fileID: 21300000, guid: 5716dc2b83bd8f14fbd266719801ec30, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 62f6525f8611f2944b47297fe6f06475, type: 3}
+  - Id: Pirate_Inner
+    Name: "\u6D77\u76D7\u5185\u886C"
+    Suit: 1
+    Type: 1
+    Icon: {fileID: 21300000, guid: 3059086a4f5bc12429e676aeda8945a1, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 7b8704118a283e648bca35e69278f15a, type: 3}
+  - Id: Pirate_Coat
+    Name: "\u6D77\u76D7\u5916\u5957"
+    Suit: 1
+    Type: 2
+    Icon: {fileID: 21300000, guid: 7dda934c747393a4ea80da22816947c2, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 24bf2506168efba409cda74e1d4b7d4a, type: 3}
+    - {fileID: 21300000, guid: 016fe5e9a4d88754e8f229a075cbe6aa, type: 3}
+  - Id: Pirate_Shoes
+    Name: "\u6D77\u76D7\u978B\u5B50"
+    Suit: 1
+    Type: 4
+    Icon: {fileID: 21300000, guid: 74dde4a2376cdab4790fffcfa5b29fdc, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 71b527397c6706c44b2437f7755038c2, type: 3}
+    - {fileID: 21300000, guid: 671871e626ddfb64e94efc9618c287c0, type: 3}
+  - Id: Pirate_Pants
+    Name: "\u6D77\u76D7\u4E0B\u88C5"
+    Suit: 1
+    Type: 3
+    Icon: {fileID: 21300000, guid: d982e68446907204d8bff23d8be46ac5, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 7d9b9232d164be6438520b73b6be8c9d, type: 3}
+  - Id: Cowboy_Head
+    Name: "\u725B\u4ED4\u5934\u9970"
+    Suit: 2
+    Type: 0
+    Icon: {fileID: 21300000, guid: f4c41440093c79945a575d4fa904470f, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 331b9ae4dd9a83e428890a443cedd646, type: 3}
+  - Id: Cowboy_Inner
+    Name: "\u725B\u4ED4\u5185\u886C"
+    Suit: 2
+    Type: 1
+    Icon: {fileID: 21300000, guid: 9031b13f30e84eb4e8f2665a19d24e0d, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 4413dd8f09e69bf47b13777fd796e49e, type: 3}
+  - Id: Cowboy_Coat
+    Name: "\u725B\u4ED4\u5916\u5957"
+    Suit: 2
+    Type: 2
+    Icon: {fileID: 21300000, guid: 124a2ff82ddb6684cab74de0801b573a, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 25d3fd56ef5f0564ba21278602acf55a, type: 3}
+    - {fileID: 21300000, guid: aaf48bb9f0ada1943a907b6e1ac2466f, type: 3}
+  - Id: Cowboy_Shoes
+    Name: "\u725B\u4ED4\u978B\u5B50"
+    Suit: 2
+    Type: 4
+    Icon: {fileID: 21300000, guid: fc737ab2a49c59e45b3a891d3902c1d2, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 09ce44ca4baab0546914fab437f1d1c5, type: 3}
+    - {fileID: 21300000, guid: 21722f4554a830049801d80fba7a3f80, type: 3}
+  - Id: Cowboy_Pants
+    Name: "\u725B\u4ED4\u4E0B\u88C5"
+    Suit: 2
+    Type: 3
+    Icon: {fileID: 21300000, guid: a05c43d54b1d29243b451dd1d96ff803, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 29ac1f6461de6ce4e9a9fa6bc8d74ce8, type: 3}
+  - Id: Elf_Head
+    Name: "\u7CBE\u7075\u5934\u9970"
+    Suit: 3
+    Type: 0
+    Icon: {fileID: 21300000, guid: 18b3145e966114043a37f4f0310f51c8, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: a8d65b9b2b333d540b77cbd044ed1c20, type: 3}
+  - Id: Elf_Inner
+    Name: "\u7CBE\u7075\u5185\u886C"
+    Suit: 3
+    Type: 1
+    Icon: {fileID: 21300000, guid: 8eb3c0692d6797b41ae70edb03e41ebc, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 59c76edc3e97b914c8234d96476db84b, type: 3}
+  - Id: Elf_Coat
+    Name: "\u7CBE\u7075\u5916\u5957"
+    Suit: 3
+    Type: 2
+    Icon: {fileID: 21300000, guid: 30571a51bb0f3354185cc64b9ee429c9, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 8da9fd55be9b1184992f0e2766aee99a, type: 3}
+    - {fileID: 21300000, guid: 3fc95a00fe645c94ebdcaa48afbea9ae, type: 3}
+  - Id: Elf_Shoes
+    Name: "\u7CBE\u7075\u978B\u5B50"
+    Suit: 3
+    Type: 4
+    Icon: {fileID: 21300000, guid: 6da168d2e9735674cbf88af3248d546b, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: 4b71037279cceb748991bde9ac006422, type: 3}
+    - {fileID: 21300000, guid: 23925333027dc9148b163df2146059bf, type: 3}
+  - Id: Elf_Pants
+    Name: "\u7CBE\u7075\u4E0B\u88C5"
+    Suit: 3
+    Type: 3
+    Icon: {fileID: 21300000, guid: 2d89e4cd23851f24d9ad1f369f6aeb87, type: 3}
+    Layers:
+    - {fileID: 21300000, guid: e9a552e80c0b24e4ba0148c459f04509, type: 3}
